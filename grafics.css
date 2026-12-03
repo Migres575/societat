@@ -1,0 +1,37 @@
+/* Millora de la llegibilitat dels gràfics */
+
+figure img,
+img[src^="data:image"],
+.grafic,
+.chart,
+.diagram,
+.esquema {
+    background-color: #ffffff !important;
+    padding: 12px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    filter: none !important;
+    opacity: 1 !important;
+    mix-blend-mode: normal !important;
+}
+
+/* Llegibilitat de les etiquetes */
+
+.grafic, .chart, .diagram, .esquema {
+    color: #172033 !important;
+}
+
+/* Peus d'imatge */
+
+figcaption {
+    color: #e2e8f0 !important;
+    font-size: 0.95rem;
+}
+
+/* Adaptació a la projecció en l'aula */
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
